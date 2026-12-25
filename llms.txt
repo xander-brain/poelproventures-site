@@ -1,9 +1,10 @@
 # Poelpro Ventures
 
-> Poelpro Ventures is the umbrella site for Poelpro LLC, based in Brevard County, Florida. Its brands are The Modern Adjuster (AI setup and training for insurance adjusters), The Modern Trades (AI setup for contractors and the trades), The Modern Proprietor (setup for owners of small inns, beach motels and vacation rentals) and Smokin Bonsai (bonsai on Florida's Space Coast). The Modern Advocate, for public adjusters, is coming soon.
+> Poelpro Ventures is the umbrella site for Poelpro LLC, based in Brevard County, Florida. Its brands are The Modern Adjuster (AI setup and training for insurance adjusters), The Modern Trades (AI setup for contractors and the trades), The Modern Proprietor (setup for owners of small inns, beach motels and vacation rentals), The Modern Advocate (AI setup and training for public adjusters) and Smokin Bonsai (bonsai on Florida's Space Coast).
 
 ## Brands
 - [The Modern Adjuster](https://www.themodernadjuster.net/)
 - [The Modern Trades](https://themoderntrades.com/)
 - [The Modern Proprietor](https://www.themodernproprietor.com/)
+- [The Modern Advocate](https://www.themodernadvocate.net/)
 - [Smokin Bonsai](https://smokinbonsai.com/)
